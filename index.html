@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Render All Elements Normally -->
+<link rel="stylesheet" href="./css/normalize.css" />
+<!-- Font Awesome Library -->
+<link rel="stylesheet" href="./css/all.min.css" />
+<!-- fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./css/master.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Start Setting Box -->
+
+    <div class="setting-box">
+        <div class="togle"><i class="fa fa-gear"></i></div>
+        <div class="stting-container">
+                        <div class="option-setting">
+                            <h4>Colors</h4>
+                            <ul class="colors-list">
+                                <li class="active" data-color="#030202" data-color2="#030202" data-number="1"></li>
+                                <li data-color="#00bbfa" data-color2="#00bbfa" data-number="2"></li>
+                                <li data-color="#ffffff" data-color2="#ffffff" data-number="3"></li>
+                                <li data-color="#3700ff" data-color2="#3700ff" data-number="4"></li>
+                                <li data-color="#fff714" data-color2="#fff714" data-number="5"></li>
+                            </ul>
+                            <span class="line"></span>
+                        </div>
+            <!-- Start random background -->
+            <div class="random-background">
+                <h4>Randoom Background</h4>
+                <span class="yes active" data-randomBackground="yes">Yes</span>
+                <span class="no" data-randomBackground="no">No</span>
+            </div>
+            <!-- End random background -->
+            <!-- Start Show bullets -->
+            <div class="show-bullets">
+                <h4>Show Bullets</h4>
+                <span data-option="block" class="active">yes</span>
+                <span data-option="none">no</span>
+            </div>
+            <!-- End Show bullets -->
+
+        </div>
+    </div>
+    <!-- End Setting Box -->
+    <!-- Start Navigation Bullets -->
+    
+    <div class="nav-bullets">
+        <ul class="all-bullets">
+            <li class="bullet" data-session=".about-us">
+                <p class="name">About</p>
+            </li>
+            <li class="bullet" data-session=".our-skills">
+                <p class="name">Skills</p>
+
+            </li>
+            <li class="bullet" data-session=".gallery">
+                <p class="name">Gallery</p>
+
+            </li>
+            <li class="bullet" data-session=".timeline">
+                <p class="name">TimeLine</p>
+
+            </li>
+        </ul>
+        </div>
+
+    <!-- End Navigation Bullets -->
+    <!-- Start Landing -->
+    <div class="landing">
+        <div class="overlay"></div>
+        <div class="header">
+            <p class="logo">Speacial Design</p>
+            <ul class="links">
+                <li><a class="active" href="#" data-session=".about-us">About</a></li>
+                <li><a href="#" data-session=".our-skills">Skills</a></li>
+                <li><a href="#" data-session=".gallery">Gallery</a></li>
+                <li><a href="#" data-session=".timeline">TimeLine</a></li>
+                <li><a href="#" data-session=".contact">Contacts</a></li>
+            </ul>
+            <button class="menue">
+                <span></span>
+                <span></span>
+                <span></span>
+            <ul class="menue-links">
+                <li><a class="active" href="#" data-session=".about-us">About</a></li>
+                <li><a href="#" data-session=".our-skills">Skills</a></li>
+                <li><a href="#" data-session=".gallery">Gallery</a></li>
+                <li><a href="#" data-session=".timeline">TimeLine</a></li>
+                <li><a href="#" data-session=".contact">Contacts</a></li>
+            </ul>
+            </button>
+        </div>
+        <div class="introductin-text">
+            <h1>we are <span>creative</span> agency</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Ipsam provident, quos dolorum dolores sit sapiente.</p>
+        </div>
+    </div>
+
+<!-- End Landing -->
+ <!-- start About Us -->
+  <div class="container">
+    
+      <div class="about-us">
+         <div class="info-box">
+             <h2>About Us</h2>
+             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                 Quibusdam deleniti quas ipsam eum! Optio voluptatibus voluptate molestias 
+                 aliquid sunt, quis in, iure nam est, totam assumenda harum amet dicta! Enim 
+                 nobis praesentium, quo natus ducimus sint, consectetur dicta corrupti illo nisi 
+                 deleniti, aut voluptatem dignissimos error laboriosam odit temporibus in!</p>
+         </div>
+         <div class="image-box">
+             <img src="./images/ilustration-photo.jpg" alt="">
+         </div>
+      </div>
+    </div>
+      <!-- End About Us -->
+       <!-- <input type="color" name="" id="color"> -->
+
+       <!-- Start Our Skills -->
+       <div class="our-skills">
+        <div class="container">
+        <h2>Our Skills</h2>
+        <div class="progress">
+            <h4>Html</h4>
+            <span>
+                <p data-progress="90%"></p>
+            </span>
+        </div>
+        <div class="progress">
+            <h4>css</h4>
+            <span>
+                <p data-progress="80%"></p>
+            </span>
+        </div>
+        <div class="progress">
+            <h4>JavaScript</h4>
+            <span>
+                <p data-progress="75%"></p>
+            </span>
+        </div>
+        <div class="progress">
+            <h4>Python</h4>
+            <span>
+                <p data-progress="40%"></p>
+            </span>
+        </div>
+       </div>
+    </div>
+       <!-- End Our Skills -->
+
+       <!-- Start Gallery -->
+        <div class="gallery">
+            <div class="container">
+                <h2>Gallery</h2>
+                <div class="image-box"><img src="./images/landing1.jpg" alt="image 01"></div>
+                <div class="image-box"><img src="./images/landing2.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing3.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing4.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing5.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing6.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing7.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing8.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/landing9.jpg" alt=""></div>
+                <div class="image-box"><img src="./images/ilustration-photo.jpg" alt=""></div>
+            </div>
+        </div>
+       <!-- End Gallery -->
+       <!-- Start Timeline -->
+       
+       <div class="timeline">
+        <div class="container">
+            <div class="timeline-content">
+                <p class="year">2018</p>
+                <div class="left">
+                    <h3>testing heading</h3>
+                    <p>Lorem ipsum dolor sit amet, 
+                        consectetur adipisicing elit. Autem, rerum!</p>
+                </div>
+                <div class="right">
+                    <h3>testing heading</h3>
+                    <p>Lorem ipsum dolor sit amet, 
+                        consectetur adipisicing elit. Autem, rerum!</p>
+                </div>
+                <p class="year">2020</p>
+                <div class="left">
+                    <h3>testing heading</h3>
+                    <p>Lorem ipsum dolor sit amet, 
+                        consectetur adipisicing elit. Autem, rerum!</p>
+                </div>
+                <div class="right">
+                    <h3>testing heading</h3>
+                    <p>Lorem ipsum dolor sit amet, 
+                        consectetur adipisicing elit. Autem, rerum!</p>
+                </div>
+            </div>
+        </div>
+       </div>
+       
+       <!-- End Timeline -->
+       <!-- Start Our Feature -->
+       
+       <div class="our-feature">
+        <div class="content">
+            <h2>Our Feature</h2>
+            <div class="box">
+                <img src="./images/landing1.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+            <div class="box">
+                <img src="./images/landing2.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+            <div class="box">
+                <img src="./images/landing3.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+            <div class="box">
+                <img src="./images/landing4.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+            <div class="box">
+                <img src="./images/landing5.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+            <div class="box">
+                <img src="./images/landing6.jpg" alt="">
+                <h4>Development</h4>
+                <p>Lorem ipsum dolor sit, amet consectetur 
+                    adipisicing elit. Excepturi, soluta.</p>
+            </div>
+        </div>
+       </div>
+       
+       <!-- End Our Feature -->
+       <!-- Start Testimonials -->
+        <div class="testimonials">
+            <div class="background"></div>
+            <div class="content">
+                <h2>Testimonials</h2>
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, tenetur?</p>
+                    <div class="person">
+                        <img src="./images/anime2 (2).jpg" alt="">
+                        <div class="dsc">
+                            <h4>Abdelrhman Sayed</h4>
+                            <p>CEO At Combany</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, tenetur?</p>
+                    <div class="person">
+                        <img src="./images/anime2 (2).jpg" alt="">
+                        <div class="dsc">
+                            <h4>Abdelrhman Sayed</h4>
+                            <p>CEO At Combany</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, tenetur?</p>
+                    <div class="person">
+                        <img src="./images/anime2 (2).jpg" alt="">
+                        <div class="dsc">
+                            <h4>Abdelrhman Sayed</h4>
+                            <p>CEO At Combany</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Testimonials -->
+        <!--  Start Contact us  -->
+        <div class="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="content">
+                    <div class="left">
+                        <input type="text" placeholder="Name">
+                        <input type="text" placeholder="Phone">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="right">
+                        <textarea name="message" placeholder="Write Your Massage"></textarea>
+                    <button type="submit">send</button>
+                </div>
+                </div>
+            </div>
+        </div>
+        <!--  End Contact us  -->
+
+
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

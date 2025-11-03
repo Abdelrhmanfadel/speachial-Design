@@ -1,0 +1,5 @@
+var landingPage = document.querySelector(".landing");
+var sourceColor = document.querySelectorAll(".colors-list li");
+var gear = document.querySelector(".setting-box .togle");
+var randomBacground = document.querySelectorAll(".random-background span");
+
